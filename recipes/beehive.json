@@ -1,0 +1,58 @@
+{
+  "id": "beehive",
+  "name": "Beehive",
+  "description": "Skep hive with a stand and an entrance. beehive.skep is selectable.",
+  "tags": [
+    "farm",
+    "outdoor",
+    "props"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "stand",
+      "primitive": "cube",
+      "size": [
+        0.2,
+        0.2,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "skep",
+      "primitive": "cube",
+      "size": [
+        0.22,
+        0.22,
+        0.28
+      ],
+      "location": [
+        0,
+        0,
+        0.18
+      ],
+      "color": "#c4a06a"
+    },
+    {
+      "name": "entrance",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.04,
+        0.03
+      ],
+      "location": [
+        0,
+        -0.12,
+        0.08
+      ],
+      "color": "#4a2c17"
+    }
+  ]
+}

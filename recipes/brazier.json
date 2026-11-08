@@ -1,0 +1,88 @@
+{
+  "id": "brazier",
+  "name": "Brazier",
+  "description": "Standing brazier: bowl, tripod, and coals. brazier.coals is selectable.",
+  "tags": [
+    "dungeon",
+    "light",
+    "metal"
+  ],
+  "target_tris": 60,
+  "parts": [
+    {
+      "name": "leg_a",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.28
+      ],
+      "location": [
+        -0.1,
+        -0.08,
+        0.14
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "leg_b",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.28
+      ],
+      "location": [
+        0.1,
+        -0.08,
+        0.14
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "leg_c",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.28
+      ],
+      "location": [
+        0,
+        0.12,
+        0.14
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "bowl",
+      "primitive": "cube",
+      "size": [
+        0.28,
+        0.28,
+        0.06
+      ],
+      "location": [
+        0,
+        0,
+        0.3
+      ],
+      "color": "#2c2c30"
+    },
+    {
+      "name": "coals",
+      "primitive": "cube",
+      "size": [
+        0.18,
+        0.18,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.34
+      ],
+      "color": "#8c2f2f"
+    }
+  ]
+}

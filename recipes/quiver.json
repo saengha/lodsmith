@@ -1,0 +1,73 @@
+{
+  "id": "quiver",
+  "name": "Quiver",
+  "description": "Arrow quiver with a strap and two shafts. quiver.strap is selectable.",
+  "tags": [
+    "armory",
+    "weapon",
+    "props"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "tube",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.08,
+        0.36
+      ],
+      "location": [
+        0,
+        0,
+        0.18
+      ],
+      "color": "#5a3a2a"
+    },
+    {
+      "name": "strap",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.02,
+        0.28
+      ],
+      "location": [
+        0,
+        -0.06,
+        0.2
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "shaft_a",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.015,
+        0.16
+      ],
+      "location": [
+        -0.02,
+        0.01,
+        0.42
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "shaft_b",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.015,
+        0.14
+      ],
+      "location": [
+        0.02,
+        -0.01,
+        0.41
+      ],
+      "color": "#6b4622"
+    }
+  ]
+}

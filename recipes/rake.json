@@ -1,0 +1,88 @@
+{
+  "id": "rake",
+  "name": "Rake",
+  "description": "Garden rake: haft, head, and three tines. rake.head is selectable.",
+  "tags": [
+    "farm",
+    "tool",
+    "outdoor"
+  ],
+  "target_tris": 60,
+  "parts": [
+    {
+      "name": "haft",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.03,
+        0.7
+      ],
+      "location": [
+        0,
+        0,
+        0.45
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "head",
+      "primitive": "cube",
+      "size": [
+        0.22,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0,
+        0,
+        0.08
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "tine_a",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.015,
+        0.08
+      ],
+      "location": [
+        -0.08,
+        0,
+        0.03
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "tine_b",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.015,
+        0.08
+      ],
+      "location": [
+        0,
+        0,
+        0.03
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "tine_c",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.015,
+        0.08
+      ],
+      "location": [
+        0.08,
+        0,
+        0.03
+      ],
+      "color": "#3a3a40"
+    }
+  ]
+}

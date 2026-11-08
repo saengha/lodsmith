@@ -1,0 +1,58 @@
+{
+  "id": "mace",
+  "name": "Mace",
+  "description": "Flanged mace: haft, collar, and head. mace.head is selectable.",
+  "tags": [
+    "armory",
+    "weapon",
+    "metal"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "haft",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        0.22
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "collar",
+      "primitive": "cube",
+      "size": [
+        0.06,
+        0.06,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.44
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "head",
+      "primitive": "cube",
+      "size": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "location": [
+        0,
+        0,
+        0.52
+      ],
+      "color": "#5a5a62"
+    }
+  ]
+}

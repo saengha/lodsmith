@@ -1,0 +1,58 @@
+{
+  "id": "pie",
+  "name": "Pie",
+  "description": "Baked pie in a tin with a crust lid. pie.crust is selectable.",
+  "tags": [
+    "kitchen",
+    "food",
+    "props"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "tin",
+      "primitive": "cube",
+      "size": [
+        0.18,
+        0.18,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "filling",
+      "primitive": "cube",
+      "size": [
+        0.15,
+        0.15,
+        0.03
+      ],
+      "location": [
+        0,
+        0,
+        0.045
+      ],
+      "color": "#8c2f2f"
+    },
+    {
+      "name": "crust",
+      "primitive": "cube",
+      "size": [
+        0.17,
+        0.17,
+        0.02
+      ],
+      "location": [
+        0,
+        0,
+        0.07
+      ],
+      "color": "#c4a06a"
+    }
+  ]
+}

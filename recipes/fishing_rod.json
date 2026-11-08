@@ -1,0 +1,58 @@
+{
+  "id": "fishing_rod",
+  "name": "Fishing rod",
+  "description": "Shore rod with a blank, reel, and line guide. fishing_rod.reel is selectable.",
+  "tags": [
+    "harbor",
+    "tool",
+    "outdoor"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "blank",
+      "primitive": "cube",
+      "size": [
+        0.7,
+        0.025,
+        0.025
+      ],
+      "location": [
+        0.1,
+        0,
+        0.04
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "reel",
+      "primitive": "cube",
+      "size": [
+        0.06,
+        0.04,
+        0.06
+      ],
+      "location": [
+        -0.16,
+        0.03,
+        0.04
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "guide",
+      "primitive": "cube",
+      "size": [
+        0.02,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0.38,
+        0.02,
+        0.04
+      ],
+      "color": "#5a5a62"
+    }
+  ]
+}

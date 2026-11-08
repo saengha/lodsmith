@@ -1,0 +1,15 @@
+{
+  "id": "garden",
+  "name": "Garden",
+  "description": "Flower pot, bush, mushroom, birdhouse, beehive, rake, and a broom.",
+  "tags": ["garden", "outdoor", "plant"],
+  "items": [
+    { "recipe": "flower_pot", "location": [0.4, 0.2, 0] },
+    { "recipe": "bush", "location": [-0.7, 0.5, 0] },
+    { "recipe": "mushroom", "location": [0.15, -0.35, 0] },
+    { "recipe": "birdhouse", "location": [1.1, 0.6, 0] },
+    { "recipe": "beehive", "location": [-1.2, -0.3, 0] },
+    { "recipe": "rake", "location": [0.9, -0.5, 0] },
+    { "recipe": "broom", "location": [1.2, -0.15, 0] }
+  ]
+}

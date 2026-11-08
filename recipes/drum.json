@@ -1,0 +1,73 @@
+{
+  "id": "drum",
+  "name": "Drum",
+  "description": "Hand drum with a skin and two lugs. drum.skin is selectable. Not a storage cask.",
+  "tags": [
+    "bard",
+    "music",
+    "props"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "shell",
+      "primitive": "cube",
+      "size": [
+        0.22,
+        0.22,
+        0.14
+      ],
+      "location": [
+        0,
+        0,
+        0.09
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "skin",
+      "primitive": "cube",
+      "size": [
+        0.24,
+        0.24,
+        0.02
+      ],
+      "location": [
+        0,
+        0,
+        0.17
+      ],
+      "color": "#e8e0d0"
+    },
+    {
+      "name": "lug_a",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.03,
+        0.08
+      ],
+      "location": [
+        -0.13,
+        0,
+        0.09
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "lug_b",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.03,
+        0.08
+      ],
+      "location": [
+        0.13,
+        0,
+        0.09
+      ],
+      "color": "#3a3a40"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "oar",
+  "name": "Oar",
+  "description": "Boat oar: loom, neck, and blade. oar.blade is selectable.",
+  "tags": [
+    "harbor",
+    "wood",
+    "tool"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "loom",
+      "primitive": "cube",
+      "size": [
+        0.55,
+        0.04,
+        0.04
+      ],
+      "location": [
+        -0.05,
+        0,
+        0.04
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "neck",
+      "primitive": "cube",
+      "size": [
+        0.1,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0.26,
+        0,
+        0.04
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "blade",
+      "primitive": "cube",
+      "size": [
+        0.16,
+        0.08,
+        0.02
+      ],
+      "location": [
+        0.42,
+        0,
+        0.03
+      ],
+      "color": "#8c6239"
+    }
+  ]
+}

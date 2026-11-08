@@ -1,0 +1,73 @@
+{
+  "id": "music_stand",
+  "name": "Music stand",
+  "description": "Folding stand with a rack and a lip. music_stand.rack is selectable. Not a lectern.",
+  "tags": [
+    "bard",
+    "furniture",
+    "indoor"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "cube",
+      "size": [
+        0.22,
+        0.22,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "post",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.9
+      ],
+      "location": [
+        0,
+        0,
+        0.49
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "rack",
+      "primitive": "cube",
+      "size": [
+        0.32,
+        0.18,
+        0.02
+      ],
+      "location": [
+        0,
+        0.04,
+        0.98
+      ],
+      "color": "#7a5429"
+    },
+    {
+      "name": "lip",
+      "primitive": "cube",
+      "size": [
+        0.32,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0,
+        -0.06,
+        0.94
+      ],
+      "color": "#4a2c17"
+    }
+  ]
+}

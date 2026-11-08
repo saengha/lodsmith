@@ -1,0 +1,58 @@
+{
+  "id": "rope_coil",
+  "name": "Rope coil",
+  "description": "Dock coil with two wraps and a bitter end. rope_coil.wrap_a is selectable.",
+  "tags": [
+    "harbor",
+    "props",
+    "outdoor"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "wrap_a",
+      "primitive": "cube",
+      "size": [
+        0.22,
+        0.22,
+        0.05
+      ],
+      "location": [
+        0,
+        0,
+        0.04
+      ],
+      "color": "#c4a06a"
+    },
+    {
+      "name": "wrap_b",
+      "primitive": "cube",
+      "size": [
+        0.18,
+        0.18,
+        0.05
+      ],
+      "location": [
+        0,
+        0,
+        0.09
+      ],
+      "color": "#b88850"
+    },
+    {
+      "name": "end",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0.14,
+        0,
+        0.07
+      ],
+      "color": "#6b4622"
+    }
+  ]
+}

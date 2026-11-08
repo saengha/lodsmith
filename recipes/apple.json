@@ -1,0 +1,58 @@
+{
+  "id": "apple",
+  "name": "Apple",
+  "description": "Fruit with a stem and a leaf. apple.leaf is selectable.",
+  "tags": [
+    "kitchen",
+    "food",
+    "props"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "fruit",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "location": [
+        0,
+        0,
+        0.04
+      ],
+      "color": "#8c2f2f"
+    },
+    {
+      "name": "stem",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.015,
+        0.03
+      ],
+      "location": [
+        0,
+        0,
+        0.09
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "leaf",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.02,
+        0.01
+      ],
+      "location": [
+        0.03,
+        0,
+        0.09
+      ],
+      "color": "#3a5a32"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "flute",
+  "name": "Flute",
+  "description": "Simple flute with a mouthpiece and two stops. flute.mouth is selectable.",
+  "tags": [
+    "bard",
+    "music",
+    "wood"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "tube",
+      "primitive": "cube",
+      "size": [
+        0.32,
+        0.025,
+        0.025
+      ],
+      "location": [
+        0,
+        0,
+        0.03
+      ],
+      "color": "#8c6239"
+    },
+    {
+      "name": "mouth",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.03,
+        0.03
+      ],
+      "location": [
+        -0.17,
+        0,
+        0.03
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "stop_a",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.02,
+        0.015
+      ],
+      "location": [
+        -0.04,
+        0.018,
+        0.03
+      ],
+      "color": "#2c2c30"
+    },
+    {
+      "name": "stop_b",
+      "primitive": "cube",
+      "size": [
+        0.015,
+        0.02,
+        0.015
+      ],
+      "location": [
+        0.06,
+        0.018,
+        0.03
+      ],
+      "color": "#2c2c30"
+    }
+  ]
+}

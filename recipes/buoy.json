@@ -1,0 +1,58 @@
+{
+  "id": "buoy",
+  "name": "Buoy",
+  "description": "Channel buoy with a float, mast, and lamp. buoy.float is selectable.",
+  "tags": [
+    "harbor",
+    "outdoor",
+    "light"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "float",
+      "primitive": "cube",
+      "size": [
+        0.2,
+        0.2,
+        0.16
+      ],
+      "location": [
+        0,
+        0,
+        0.1
+      ],
+      "color": "#8c2f2f"
+    },
+    {
+      "name": "mast",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.22
+      ],
+      "location": [
+        0,
+        0,
+        0.28
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "lamp",
+      "primitive": "cube",
+      "size": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "location": [
+        0,
+        0,
+        0.42
+      ],
+      "color": "#d9c27a"
+    }
+  ]
+}

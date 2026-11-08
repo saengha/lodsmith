@@ -1,0 +1,73 @@
+{
+  "id": "bow",
+  "name": "Bow",
+  "description": "Hunting bow: stave, grip, and string nocks. bow.stave is selectable.",
+  "tags": [
+    "armory",
+    "weapon",
+    "wood"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "stave",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.7
+      ],
+      "location": [
+        0,
+        0,
+        0.38
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "grip",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.04,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        0.38
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "nock_top",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.05,
+        0.03
+      ],
+      "location": [
+        0,
+        0.02,
+        0.74
+      ],
+      "color": "#8c6239"
+    },
+    {
+      "name": "nock_bot",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.05,
+        0.03
+      ],
+      "location": [
+        0,
+        0.02,
+        0.04
+      ],
+      "color": "#8c6239"
+    }
+  ]
+}

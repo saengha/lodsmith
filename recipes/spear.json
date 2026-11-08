@@ -1,0 +1,58 @@
+{
+  "id": "spear",
+  "name": "Spear",
+  "description": "Hunting spear: shaft, socket, and head. spear.head is a cube.",
+  "tags": [
+    "armory",
+    "weapon",
+    "metal"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "shaft",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.85
+      ],
+      "location": [
+        0,
+        0,
+        0.45
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "socket",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        0.06
+      ],
+      "location": [
+        0,
+        0,
+        0.9
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "head",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.14
+      ],
+      "location": [
+        0,
+        0,
+        1.0
+      ],
+      "color": "#5a5a62"
+    }
+  ]
+}

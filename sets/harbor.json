@@ -1,0 +1,15 @@
+{
+  "id": "harbor",
+  "name": "Harbor",
+  "description": "Anchor, buoy, oar, rope coil, fishing rod, crate, and a barrel.",
+  "tags": ["harbor", "outdoor", "water"],
+  "items": [
+    { "recipe": "anchor", "location": [-1.1, 0.4, 0] },
+    { "recipe": "buoy", "location": [0.9, 0.5, 0] },
+    { "recipe": "oar", "location": [0.2, -0.6, 0] },
+    { "recipe": "rope_coil", "location": [-0.4, -0.5, 0] },
+    { "recipe": "fishing_rod", "location": [1.3, -0.3, 0] },
+    { "recipe": "crate", "location": [-1.4, -0.6, 0] },
+    { "recipe": "barrel", "location": [1.5, 0.6, 0] }
+  ]
+}

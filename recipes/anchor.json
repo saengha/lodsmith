@@ -1,0 +1,73 @@
+{
+  "id": "anchor",
+  "name": "Anchor",
+  "description": "Harbor anchor: shank, stock, and two flukes. anchor.shank is selectable.",
+  "tags": [
+    "harbor",
+    "metal",
+    "props"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "shank",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        0.28
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "stock",
+      "primitive": "cube",
+      "size": [
+        0.28,
+        0.04,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.44
+      ],
+      "color": "#5a5a62"
+    },
+    {
+      "name": "fluke_l",
+      "primitive": "cube",
+      "size": [
+        0.1,
+        0.04,
+        0.12
+      ],
+      "location": [
+        -0.08,
+        0,
+        0.08
+      ],
+      "color": "#2c2c30"
+    },
+    {
+      "name": "fluke_r",
+      "primitive": "cube",
+      "size": [
+        0.1,
+        0.04,
+        0.12
+      ],
+      "location": [
+        0.08,
+        0,
+        0.08
+      ],
+      "color": "#2c2c30"
+    }
+  ]
+}

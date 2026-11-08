@@ -1,0 +1,58 @@
+{
+  "id": "dagger",
+  "name": "Dagger",
+  "description": "Short blade with a guard and a grip. dagger.blade is a cube. Not a kitchen knife.",
+  "tags": [
+    "armory",
+    "weapon",
+    "metal"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "blade",
+      "primitive": "cube",
+      "size": [
+        0.16,
+        0.02,
+        0.04
+      ],
+      "location": [
+        0.08,
+        0,
+        0.03
+      ],
+      "color": "#5a5a62"
+    },
+    {
+      "name": "guard",
+      "primitive": "cube",
+      "size": [
+        0.02,
+        0.08,
+        0.03
+      ],
+      "location": [
+        -0.01,
+        0,
+        0.03
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "grip",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.03,
+        0.03
+      ],
+      "location": [
+        -0.06,
+        0,
+        0.03
+      ],
+      "color": "#4a2c17"
+    }
+  ]
+}

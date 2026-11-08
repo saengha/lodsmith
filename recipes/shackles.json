@@ -1,0 +1,58 @@
+{
+  "id": "shackles",
+  "name": "Shackles",
+  "description": "Wall irons: two cuffs and a bar. shackles.bar is selectable.",
+  "tags": [
+    "dungeon",
+    "metal",
+    "props"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "cuff_l",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.04,
+        0.08
+      ],
+      "location": [
+        -0.1,
+        0,
+        0.12
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "cuff_r",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.04,
+        0.08
+      ],
+      "location": [
+        0.1,
+        0,
+        0.12
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "bar",
+      "primitive": "cube",
+      "size": [
+        0.22,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "color": "#2c2c30"
+    }
+  ]
+}

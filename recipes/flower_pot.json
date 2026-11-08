@@ -1,0 +1,58 @@
+{
+  "id": "flower_pot",
+  "name": "Flower pot",
+  "description": "Clay pot with soil and a plant tuft. flower_pot.tuft is selectable.",
+  "tags": [
+    "farm",
+    "outdoor",
+    "plant"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "pot",
+      "primitive": "cube",
+      "size": [
+        0.14,
+        0.14,
+        0.12
+      ],
+      "location": [
+        0,
+        0,
+        0.06
+      ],
+      "color": "#a06040"
+    },
+    {
+      "name": "soil",
+      "primitive": "cube",
+      "size": [
+        0.11,
+        0.11,
+        0.03
+      ],
+      "location": [
+        0,
+        0,
+        0.13
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "tuft",
+      "primitive": "cube",
+      "size": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "location": [
+        0,
+        0,
+        0.2
+      ],
+      "color": "#3a5a32"
+    }
+  ]
+}

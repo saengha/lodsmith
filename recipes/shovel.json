@@ -1,0 +1,58 @@
+{
+  "id": "shovel",
+  "name": "Shovel",
+  "description": "Yard shovel with a blade, socket, and haft. shovel.blade is selectable.",
+  "tags": [
+    "farm",
+    "tool",
+    "outdoor"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "haft",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.7
+      ],
+      "location": [
+        0,
+        0,
+        0.45
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "socket",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        0.08
+      ],
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "blade",
+      "primitive": "cube",
+      "size": [
+        0.16,
+        0.04,
+        0.14
+      ],
+      "location": [
+        0,
+        0,
+        0.04
+      ],
+      "color": "#5a5a62"
+    }
+  ]
+}

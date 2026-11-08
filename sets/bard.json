@@ -1,0 +1,14 @@
+{
+  "id": "bard",
+  "name": "Bard corner",
+  "description": "Lute, drum, flute, music stand, stool, and a mug.",
+  "tags": ["bard", "music", "indoor"],
+  "items": [
+    { "recipe": "stool", "location": [0, 0, 0] },
+    { "recipe": "lute", "location": [0.15, 0.1, 0.46] },
+    { "recipe": "drum", "location": [0.7, -0.2, 0] },
+    { "recipe": "flute", "location": [-0.35, 0.15, 0.46] },
+    { "recipe": "music_stand", "location": [-0.85, 0.4, 0] },
+    { "recipe": "mug", "location": [-0.2, -0.15, 0.46] }
+  ]
+}

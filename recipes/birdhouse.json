@@ -1,0 +1,73 @@
+{
+  "id": "birdhouse",
+  "name": "Birdhouse",
+  "description": "Yard birdhouse: box, roof, perch, and a hole plate. birdhouse.perch is selectable.",
+  "tags": [
+    "farm",
+    "outdoor",
+    "wood"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "box",
+      "primitive": "cube",
+      "size": [
+        0.16,
+        0.14,
+        0.16
+      ],
+      "location": [
+        0,
+        0,
+        0.2
+      ],
+      "color": "#7a5429"
+    },
+    {
+      "name": "roof",
+      "primitive": "cube",
+      "size": [
+        0.2,
+        0.18,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.3
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "perch",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.02,
+        0.02
+      ],
+      "location": [
+        0,
+        -0.09,
+        0.16
+      ],
+      "color": "#6b4622"
+    },
+    {
+      "name": "plate",
+      "primitive": "cube",
+      "size": [
+        0.06,
+        0.02,
+        0.06
+      ],
+      "location": [
+        0,
+        -0.08,
+        0.22
+      ],
+      "color": "#2c2c30"
+    }
+  ]
+}

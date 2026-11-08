@@ -1,0 +1,58 @@
+{
+  "id": "broom",
+  "name": "Broom",
+  "description": "Yard broom with a bound head. broom.head is selectable.",
+  "tags": [
+    "farm",
+    "tool",
+    "indoor"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "haft",
+      "primitive": "cube",
+      "size": [
+        0.03,
+        0.03,
+        0.7
+      ],
+      "location": [
+        0,
+        0,
+        0.45
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "bind",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "color": "#5a3a2a"
+    },
+    {
+      "name": "head",
+      "primitive": "cube",
+      "size": [
+        0.16,
+        0.06,
+        0.12
+      ],
+      "location": [
+        0,
+        0,
+        0.05
+      ],
+      "color": "#c4a06a"
+    }
+  ]
+}

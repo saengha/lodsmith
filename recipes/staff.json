@@ -1,0 +1,58 @@
+{
+  "id": "staff",
+  "name": "Staff",
+  "description": "Mage staff with a wrapped grip and a crystal cap. staff.cap is selectable.",
+  "tags": [
+    "armory",
+    "magic",
+    "wood"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "shaft",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        1.1
+      ],
+      "location": [
+        0,
+        0,
+        0.55
+      ],
+      "color": "#4a2c17"
+    },
+    {
+      "name": "wrap",
+      "primitive": "cube",
+      "size": [
+        0.06,
+        0.06,
+        0.16
+      ],
+      "location": [
+        0,
+        0,
+        0.35
+      ],
+      "color": "#5a3a2a"
+    },
+    {
+      "name": "cap",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.08,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        1.15
+      ],
+      "color": "#6a4a6a"
+    }
+  ]
+}

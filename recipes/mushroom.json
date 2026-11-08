@@ -1,0 +1,58 @@
+{
+  "id": "mushroom",
+  "name": "Mushroom",
+  "description": "Forest mushroom: stem, cap, and gill plate. mushroom.cap is selectable.",
+  "tags": [
+    "outdoor",
+    "plant",
+    "props"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "stem",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        0.05
+      ],
+      "color": "#e8e0d0"
+    },
+    {
+      "name": "cap",
+      "primitive": "cube",
+      "size": [
+        0.14,
+        0.14,
+        0.05
+      ],
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "color": "#8c2f2f"
+    },
+    {
+      "name": "gills",
+      "primitive": "cube",
+      "size": [
+        0.12,
+        0.12,
+        0.015
+      ],
+      "location": [
+        0,
+        0,
+        0.095
+      ],
+      "color": "#d0b090"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "candelabra",
+  "name": "Candelabra",
+  "description": "Three-arm candelabra with cups. candelabra.arm_b is selectable. Not a single candle.",
+  "tags": [
+    "dungeon",
+    "light",
+    "indoor"
+  ],
+  "target_tris": 60,
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "cube",
+      "size": [
+        0.12,
+        0.12,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "color": "#2c2c30"
+    },
+    {
+      "name": "stem",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.18
+      ],
+      "location": [
+        0,
+        0,
+        0.13
+      ],
+      "color": "#3a3a40"
+    },
+    {
+      "name": "arm_l",
+      "primitive": "cube",
+      "size": [
+        0.12,
+        0.03,
+        0.03
+      ],
+      "location": [
+        -0.08,
+        0,
+        0.22
+      ],
+      "color": "#5a5a62"
+    },
+    {
+      "name": "arm_r",
+      "primitive": "cube",
+      "size": [
+        0.12,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0.08,
+        0,
+        0.22
+      ],
+      "color": "#5a5a62"
+    },
+    {
+      "name": "cup",
+      "primitive": "cube",
+      "size": [
+        0.05,
+        0.05,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.26
+      ],
+      "color": "#d9c27a"
+    }
+  ]
+}

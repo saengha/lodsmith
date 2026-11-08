@@ -1,0 +1,73 @@
+{
+  "id": "spikes",
+  "name": "Spikes",
+  "description": "Floor spike trap: plate and three points. spikes.point_b is selectable.",
+  "tags": [
+    "dungeon",
+    "metal",
+    "props"
+  ],
+  "target_tris": 48,
+  "parts": [
+    {
+      "name": "plate",
+      "primitive": "cube",
+      "size": [
+        0.32,
+        0.32,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "color": "#4a4a50"
+    },
+    {
+      "name": "point_a",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.18
+      ],
+      "location": [
+        -0.08,
+        -0.06,
+        0.13
+      ],
+      "color": "#5a5a62"
+    },
+    {
+      "name": "point_b",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.22
+      ],
+      "location": [
+        0.02,
+        0.04,
+        0.15
+      ],
+      "color": "#5a5a62"
+    },
+    {
+      "name": "point_c",
+      "primitive": "cube",
+      "size": [
+        0.04,
+        0.04,
+        0.16
+      ],
+      "location": [
+        0.08,
+        -0.06,
+        0.12
+      ],
+      "color": "#5a5a62"
+    }
+  ]
+}

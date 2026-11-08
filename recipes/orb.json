@@ -1,0 +1,58 @@
+{
+  "id": "orb",
+  "name": "Orb",
+  "description": "Glow orb on a small stand. orb.glow is selectable.",
+  "tags": [
+    "magic",
+    "dungeon",
+    "props"
+  ],
+  "target_tris": 36,
+  "parts": [
+    {
+      "name": "stand",
+      "primitive": "cube",
+      "size": [
+        0.08,
+        0.08,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "color": "#2c2c30"
+    },
+    {
+      "name": "glow",
+      "primitive": "cube",
+      "size": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "color": "#6a4a6a"
+    },
+    {
+      "name": "band",
+      "primitive": "cube",
+      "size": [
+        0.13,
+        0.03,
+        0.03
+      ],
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "color": "#d9c27a"
+    }
+  ]
+}
