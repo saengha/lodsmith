@@ -10,6 +10,37 @@ Local, recipe-driven **low-poly props** for indie games. You install a Blender a
 
 https://github.com/user-attachments/assets/abafca40-edd1-44c6-9edf-cc3af8e0bce3
 
+![Blender 4.2 with the tavern set built by lodsmith: viewport statistics read 588 triangles, and the outliner lists lodsmith.set.tavern with its ten named parts](docs/viewport-tavern.png)
+
+## Install (Blender 4.2+)
+
+Tested on Blender 4.2.9 LTS.
+
+Download the latest `lodsmith-*.zip` from [Releases](https://github.com/saengha/lodsmith/releases/latest) and drag it into Blender, or install it from the preferences:
+
+1. **Edit → Preferences → Get Extensions** → drop-down in the top right → **Install from Disk** → pick the zip.
+2. Enable **Lodsmith**.
+3. Open the panel and build:
+   - 3D Viewport → sidebar (N) → **Lodsmith**
+   - Type a prompt (`tavern`, `smithy`, `모루`, `모닥불`, `선술집`) → **Plan** or **Build prompt**
+   - Or pick a single recipe → **Build**
+   - **Validate** checks names and triangle count
+   - **Export GLB** writes the active parent and its children
+
+You should get a parent like `lodsmith.crate` with named parts (floor, walls, lid) — not a single cube. Builds go in a `lodsmith` collection. Building the same recipe again replaces the previous parent. A set lands under `lodsmith.set.tavern`. **Snap Z to ground** keeps the 3D cursor's XY and plants props at Z=0. **Clear lodsmith** deletes lodsmith objects. Build hides the factory `Cube` so a 0.8m crate is not swallowed by the 2m default mesh.
+
+**Working from a clone.** **Install from Disk** only takes a `.zip`, so a cloned repository folder cannot be installed as-is. Either build the package yourself:
+
+```bash
+blender --command extension build --source-dir . --output-dir dist
+```
+
+and install `dist/lodsmith-*.zip` with **Install from Disk** — or add the clone as a local repository: **Edit → Preferences → Get Extensions → Repositories** (top right) → **+ → Add Local Repository**, and point it at the folder that *contains* your `lodsmith` clone. Blender treats each subfolder holding a `blender_manifest.toml` as a package, so a clone at `~/dev/lodsmith` needs `~/dev` as the repository.
+
+Shipped recipes: 136 ids — `python -m addon list`. Includes kitchen, smithy, camp, farm, dungeon, furniture, armory, plus harbor (`anchor`, `buoy`, `oar`), bard (`lute`, `drum`, `flute`), garden (`flower_pot`, `beehive`, `mushroom`), and more weapons/tools (`bow`, `spear`, `shovel`).
+
+Shipped sets: `tavern`, `warehouse`, `yard`, `camp`, `market`, `entrance`, `crate_stack`, `wellside`, `facade`, `smithy`, `inn`, `kitchen`, `dungeon`, `armory`, `farm`, `harbor`, `bard`, `garden`.
+
 ## Why this exists
 
 **Most 3D asset workflows are heavy before you even open the file.** The usual path: visit a marketplace → create an account → search through listings → read the license → download a zip → import and re-optimize until the mesh fits your poly budget. What you get at the end is one fused, unnamed mesh built for someone else's use case, which you then have to cut down to size yourself.
@@ -29,35 +60,6 @@ Most Blender + AI tools take one of two other roads instead: let an agent run ar
 
 lodsmith starts as JSON recipes plus Blender operators. A local LLM planner can come later; today `lodsmith plan` is a keyword matcher that never leaves the machine. It is not a wrapper around those cloud mesh APIs.
 
-## Why contribute
-
-The useful indie vocabulary is small (tavern, warehouse, camp, smithy, inn, dungeon, farm, harbor) and the catalog is **136 recipes / 18 sets**. A merged `id` is a public name. Build already creates `lodsmith.crate` with `crate.lid` (72 tris), plus names like `anvil.horn`, `bed.pillow`, `bellows.nozzle`, `wardrobe.door_l`. Agents type those same ids. The next careful name is claimed once. Kenney ships meshes you consume. Hosted generators ship a new unnamed mesh each prompt. Here you ship a **rebuildable recipe** — named cube parts, meters, `target_tris`. Don't exec bpy.
-
-A first PR is one JSON file. You do not need Python. Near-duplicate crates and 1 cm-taller stools will be closed. Offensive or troll ids are closed by maintainers; CI also rejects reserved slugs. Credit is git plus [CREDITS.md](CREDITS.md), not a coin or a download counter. `plan` already accepts Korean (`선술집`, `모루`, `모닥불`, `의자`, `상자`); aliases for a new id are optional maintainer follow-up.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Install (Blender 4.2+)
-
-Download the latest `lodsmith-*.zip` from [Releases](https://github.com/saengha/lodsmith/releases/latest) and drag it into Blender, or install it from the preferences:
-
-1. **Edit → Preferences → Get Extensions** → drop-down in the top right → **Install from Disk** → pick the zip.
-2. Enable **Lodsmith**.
-3. Open the panel and build:
-   - 3D Viewport → sidebar (N) → **Lodsmith**
-   - Type a prompt (`tavern`, `smithy`, `모루`, `모닥불`, `선술집`) → **Plan** or **Build prompt**
-   - Or pick a single recipe → **Build**
-   - **Validate** checks names and triangle count
-   - **Export GLB** writes the active parent and its children
-
-You should get a parent like `lodsmith.crate` with named parts (floor, walls, lid) — not a single cube. Builds go in a `lodsmith` collection. Building the same recipe again replaces the previous parent. A set lands under `lodsmith.set.tavern`. **Snap Z to ground** keeps the 3D cursor's XY and plants props at Z=0. **Clear lodsmith** deletes lodsmith objects. Build hides the factory `Cube` so a 0.8m crate is not swallowed by the 2m default mesh.
-
-Working from a clone instead of the release zip: use the same **Install from Disk** and select the repository folder — the one that contains `blender_manifest.toml`.
-
-Shipped recipes: 136 ids — `python -m addon list`. Includes kitchen, smithy, camp, farm, dungeon, furniture, armory, plus harbor (`anchor`, `buoy`, `oar`), bard (`lute`, `drum`, `flute`), garden (`flower_pot`, `beehive`, `mushroom`), and more weapons/tools (`bow`, `spear`, `shovel`).
-
-Shipped sets: `tavern`, `warehouse`, `yard`, `camp`, `market`, `entrance`, `crate_stack`, `wellside`, `facade`, `smithy`, `inn`, `kitchen`, `dungeon`, `armory`, `farm`, `harbor`, `bard`, `garden`.
-
 ## CLI (no Blender)
 
 From the repo root:
@@ -70,7 +72,7 @@ python -m addon sets
 python -m addon validate
 python -m addon compile crate
 python -m addon compose tavern
-python -m addon plan "wooden keg for a tavern"
+python -m addon plan "wooden keg for a tavern"  # keyword-matched against recipe metadata (budget & rules)
 python -m addon plan "선술집"
 python -m addon plan "모루"
 python -m addon plan "don't exec bpy"
@@ -78,13 +80,21 @@ python -m addon plan "don't exec bpy"
 
 `validate` is what CI runs. `compile` prints the scene graph JSON the Build operator consumes. `plan` ranks shipped recipes **and sets**; it does not call a model. Korean aliases (`선술집`, `모루`, `모닥불`, `의자`, `상자`) map onto the same catalog. `72 tris` and `don't exec bpy` rank the shipped crate — that is the budget and the rule, not a download counter.
 
-## Add a recipe
+## Contribute / Add a recipe
+
+The useful indie vocabulary is small (tavern, warehouse, camp, smithy, inn, dungeon, farm, harbor) and the catalog is **136 recipes / 18 sets**. A merged `id` is a public name. Build already creates `lodsmith.crate` with `crate.lid` (72 tris), plus names like `anvil.horn`, `bed.pillow`, `bellows.nozzle`, `wardrobe.door_l`. Agents type those same ids. Each asset ID is shared by humans and AI agents alike, so we keep names canonical and avoid near-duplicates. Kenney ships meshes you consume. Hosted generators ship a new unnamed mesh each prompt. Here you ship a **rebuildable recipe** — named cube parts, meters, `target_tris`. Don't exec bpy.
+
+A first PR is one JSON file, and you do not need Python:
 
 ```bash
 python -m addon new recipe stool_tall --name "Tall stool"
 ```
 
-Edit the JSON (`id` = filename, `target_tris` = `12 ×` part count), run `python -m addon validate` and `python -m pytest`, add a [CREDITS.md](CREDITS.md) line, open a PR, tag **@saengha**. You do not need to edit Python, planner synonyms, or the README shipped list. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Edit the JSON (`id` = filename, `target_tris` = `12 ×` part count), run `python -m addon validate` and `python -m pytest`, add a [CREDITS.md](CREDITS.md) line, open a PR, tag **@saengha**. You do not need to edit Python, planner synonyms, or the README shipped list.
+
+Near-duplicate crates and 1 cm-taller stools will be closed. Offensive or troll ids are closed by maintainers; CI also rejects reserved slugs. Credit is git plus [CREDITS.md](CREDITS.md), not a coin or a download counter. `plan` already accepts Korean (`선술집`, `모루`, `모닥불`, `의자`, `상자`); aliases for a new id are optional maintainer follow-up.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Free vs later (hosted)
 
