@@ -8,27 +8,7 @@ Local, recipe-driven **low-poly props** for indie games. You install a Blender a
 
 ## Demo
 
-
-
-
 https://github.com/user-attachments/assets/abafca40-edd1-44c6-9edf-cc3af8e0bce3
-
-
-
-
-<!--
-여기에 짧은 GIF 또는 영상을 넣으세요. 예시:
-
-![demo](docs/demo.gif)
-
-또는 유튜브에 올렸다면 썸네일 클릭 링크로:
-
-[![Watch the demo](docs/thumbnail.png)](https://youtu.be/영상ID)
-
-GitHub는 리포 안에 이미지/GIF/mp4를 커밋해두면 바로 렌더링합니다.
-mp4는 README에서 자동재생이 안 되니, 첫 화면용으로는 GIF로 변환해서 올리고
-전체 길이 영상은 아래처럼 링크만 거는 걸 추천합니다.
--->
 
 ## Why this exists
 
@@ -59,12 +39,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Install (Blender 4.2+)
 
-1. Clone this repository.
-2. In Blender:
-   - **Edit → Preferences → Get Extensions → Install from Disk** (or **Add-ons → Install** on older layouts)
-   - Select this folder — the one that contains `blender_manifest.toml`.
-3. Enable **Lodsmith**.
-4. Open the panel and build:
+Download the latest `lodsmith-*.zip` from [Releases](https://github.com/saengha/lodsmith/releases/latest) and drag it into Blender, or install it from the preferences:
+
+1. **Edit → Preferences → Get Extensions** → drop-down in the top right → **Install from Disk** → pick the zip.
+2. Enable **Lodsmith**.
+3. Open the panel and build:
    - 3D Viewport → sidebar (N) → **Lodsmith**
    - Type a prompt (`tavern`, `smithy`, `모루`, `모닥불`, `선술집`) → **Plan** or **Build prompt**
    - Or pick a single recipe → **Build**
@@ -72,6 +51,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
    - **Export GLB** writes the active parent and its children
 
 You should get a parent like `lodsmith.crate` with named parts (floor, walls, lid) — not a single cube. Builds go in a `lodsmith` collection. Building the same recipe again replaces the previous parent. A set lands under `lodsmith.set.tavern`. **Snap Z to ground** keeps the 3D cursor's XY and plants props at Z=0. **Clear lodsmith** deletes lodsmith objects. Build hides the factory `Cube` so a 0.8m crate is not swallowed by the 2m default mesh.
+
+Working from a clone instead of the release zip: use the same **Install from Disk** and select the repository folder — the one that contains `blender_manifest.toml`.
 
 Shipped recipes: 136 ids — `python -m addon list`. Includes kitchen, smithy, camp, farm, dungeon, furniture, armory, plus harbor (`anchor`, `buoy`, `oar`), bard (`lute`, `drum`, `flute`), garden (`flower_pot`, `beehive`, `mushroom`), and more weapons/tools (`bow`, `spear`, `shovel`).
 
