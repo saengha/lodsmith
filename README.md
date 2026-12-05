@@ -6,7 +6,7 @@
 
 Local, recipe-driven **low-poly props** for indie games: 136 recipes and 18 full sets, built inside Blender. You install a Blender add-on, pick `crate`, hit Build, and get named mesh parts with a known triangle budget — no cloud account, no `exec()` of arbitrary `bpy`.
 
-[Download latest lodsmith-\*.zip](https://github.com/saengha/lodsmith/releases/latest) — drag and drop into Blender 4.2+.
+> **[Download latest `lodsmith-*.zip`](https://github.com/saengha/lodsmith/releases/latest)** — drag and drop into Blender 4.2+.
 
 ## Demo
 
@@ -80,7 +80,7 @@ python -m addon plan "모루"
 python -m addon plan "blacksmith anvil"
 ```
 
-`validate` is what CI runs. `compile` prints the scene graph JSON the Build operator consumes. `plan` ranks shipped recipes **and sets**; it does not call a model. Korean aliases (`선술집`, `모루`, `모닥불`, `의자`, `상자`) are built in and map onto the same catalog. `72 tris` ranks the shipped crate — that is its triangle budget.
+`validate` is what CI runs. `compile` prints the scene graph JSON the Build operator consumes. `plan` ranks shipped recipes **and sets**; it does not call a model. Korean aliases (`선술집`, `모루`, `모닥불`, `의자`, `상자`) are built in and map onto the same catalog.
 
 ## Contribute / Add a recipe
 
