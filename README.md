@@ -10,7 +10,7 @@ Local, recipe-driven **low-poly props** for indie games: 136 recipes and 18 full
 
 ## Demo
 
-https://github.com/user-attachments/assets/abafca40-edd1-44c6-9edf-cc3af8e0bce3
+![lodsmith demo](docs/demo.gif)
 
 ![Blender 4.2 with the tavern set built by lodsmith: viewport statistics read 588 triangles, and the outliner lists lodsmith.set.tavern with its ten named parts](docs/viewport-tavern.png)
 
